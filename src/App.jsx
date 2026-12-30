@@ -44,7 +44,7 @@ const App = () => {
       location: "Los Gatos, USA"
     },
     {
-      brandLogo: "https://cdn.vectorstock.com/i/1000v/37/38/google-logo-vector-58333738.jpg",
+      brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Pb0qEeI0lIbLFvVltZRNDd3HMitPODL-c-XFbHLNIQ&s=10",
       companyName: "Google",
       datePosted: "1 week ago",
       post: "Cloud Solutions Architect",
