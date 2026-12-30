@@ -34,7 +34,7 @@ const App = () => {
       location: "Cupertino, USA"
     },
     {
-      brandLogo: "https://images.ctfassets.net/4cd45et68cgf/Rx83JoRDMkYNlMC9MKzcB/2b14d5a59fc3937afd3f03191e19502d/Netflix-Symbol.png?w=700&h=456",
+      brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoMznz1zJ3fNTFggg26u-HrG1L7P1uQHJ4uqv7cishUA&s=10",
       companyName: "Netflix",
       datePosted: "10 days ago",
       post: "Machine Learning Engineer",
