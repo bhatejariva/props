@@ -9,8 +9,7 @@ const Card = (props) => {
                     <button>Save <Bookmark size={10} /> </button>
                 </div>
                 <div className="center">
-                    <h3>{props.company}</h3> 
-                    <h4><span>{props.datePosted}</span></h4>
+                    <h3>{props.company}</h3> <h5><span>{props.datePosted}</span></h5>
                     <h2>{props.post}</h2>
                     <div className='tag'>
                         <h4>{props.tag1}</h4>
