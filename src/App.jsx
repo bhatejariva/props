@@ -44,7 +44,7 @@ const App = () => {
       location: "Los Gatos, USA"
     },
     {
-      brandLogo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1200px-Google_%22G%22_logo.svg.png",
+      brandLogo: "https://cdn.vectorstock.com/i/1000v/37/38/google-logo-vector-58333738.jpg",
       companyName: "Google",
       datePosted: "1 week ago",
       post: "Cloud Solutions Architect",
@@ -64,7 +64,7 @@ const App = () => {
       location: "Redmond, USA"
     },
     {
-      brandLogo: "https://blog.logomaster.ai/hs-fs/hubfs/ibm-logo-1967.jpg?width=672&height=454&name=ibm-logo-1967.jpg",
+      brandLogo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Tq5wCZjxj-4kYHXSqjFCpZAlA3LWxC3GRINcVk8dlw&s=10",
       companyName: "IBM",
       datePosted: "2 days ago",
       post: "AI Research Engineer",
