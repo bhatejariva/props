@@ -5,7 +5,7 @@ const Card = (props) => {
         <div className="card">
             <div>
                 <div className="top">
-                    <img src={props.brandLogo} alt="logo" />
+                    <img src={props.brandLogo} alt="nachioooooo" />
                     <button>Save <Bookmark size={10} /> </button>
                 </div>
                 <div className="center">
